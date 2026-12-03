@@ -10,7 +10,7 @@ Maintained by **[CanIGo](https://canigo.world)** — a visa and travel guide for
 
 | File | Rows | What |
 |---|---|---|
-| [`data/visa-rules-official.csv`](data/visa-rules-official.csv) | 843 | Passport → destination: regime, maximum stay, the official source and its URL, the date we last checked it |
+| [`data/visa-rules-official.csv`](data/visa-rules-official.csv) | 840 | Passport → destination: regime, maximum stay, the official source and its URL, the date we last checked it |
 | [`data/digital-nomad-visas.json`](data/digital-nomad-visas.json) | 26 | Digital-nomad / remote-work visa programmes, each verified on the programme's official page |
 
 ### `visa-rules-official.csv`
@@ -35,6 +35,10 @@ Coverage is deepest for the passports of Russia, Kazakhstan, Belarus, Ukraine, U
 
 Rules change. Always confirm with the official source (or the embassy) before you travel — that is exactly why every row carries its URL and check date.
 
+## Disclaimer
+
+The data is provided **as is, without any warranty**, for information only. It is not legal or immigration advice. Entry decisions are made by border authorities; always check the official source or the embassy before travelling.
+
 ## Licence
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Use it freely, including commercially, with attribution: **"Data: CanIGo (canigo.world)"** with a link to https://canigo.world.
@@ -49,4 +53,4 @@ Rules change. Always confirm with the official source (or the embassy) before yo
 
 Ведёт **[CanIGo](https://canigo.world)** — справочник по визам и путешествиям для граждан России, Казахстана, Узбекистана, Кыргызстана, Беларуси и соседних стран. Полная версия каждого правила (условия, безопасность, здоровье, перелёты, сезоны) — по ссылке в колонке `canigo_page`.
 
-Перед поездкой всегда сверяйтесь с официальным источником — поэтому в каждой строке есть ссылка и дата проверки. Лицензия CC BY 4.0, с указанием «Данные: CanIGo (canigo.world)».
+Данные предоставляются «как есть», без гарантий, и не являются юридической или миграционной консультацией; решение о въезде принимает пограничная служба. Перед поездкой всегда сверяйтесь с официальным источником — поэтому в каждой строке есть ссылка и дата проверки. Лицензия CC BY 4.0, с указанием «Данные: CanIGo (canigo.world)».
