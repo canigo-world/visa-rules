@@ -2,13 +2,31 @@
   "title": "Visa rules with official sources — CanIGo open dataset (preview, snapshot 2026-12-03)",
   "upload_type": "dataset",
   "version": "0.1",
-  "description": "<p><strong>Preview snapshot as of 3 December 2026.</strong> Provided as is, without any warranty, for information only; not legal or immigration advice. Entry decisions are made by border authorities — always check the official source or the embassy before travelling. The current version of every rule is on <a href=\"https://canigo.world\">canigo.world</a>.</p><p>A compilation of 726 passport → destination entry rules for ordinary-passport tourists, collected from official government sources (legal acts, immigration services, official e-visa / ETA portals). Each row gives the regime, the maximum stay where stated, a link to the specific page or act the rule was taken from, and the date it was last checked.</p><p>Compiled by CanIGo — <a href=\"https://canigo.world\">https://canigo.world</a>.</p>",
-  "creators": [{ "name": "CanIGo" }],
+  "description": "<p><strong>Preview snapshot as of 3 December 2026.</strong> A research compilation published for informational and research purposes; it makes no claim to accuracy, completeness or currency. Provided as is, without any warranty, for information only; not legal or immigration advice. Entry decisions are made by border authorities — always check the official source or the embassy before travelling. The current version of every rule is on <a href=\"https://canigo.world\">canigo.world</a>.</p><p>A compilation of 726 passport → destination entry rules for ordinary-passport tourists, collected from official government sources (legal acts, immigration services, official e-visa / ETA portals). Each row gives the regime, the maximum stay where stated, a link to the specific page or act the rule was taken from, and the date it was last checked.</p><p>Compiled by CanIGo — <a href=\"https://canigo.world\">https://canigo.world</a>.</p>",
+  "creators": [
+    {
+      "name": "CanIGo"
+    }
+  ],
   "license": "cc-by-4.0",
-  "keywords": ["visa", "visa requirements", "travel", "open data", "immigration"],
+  "keywords": [
+    "visa",
+    "visa requirements",
+    "travel",
+    "open data",
+    "immigration"
+  ],
   "related_identifiers": [
-    { "identifier": "https://canigo.world", "relation": "isDocumentedBy", "resource_type": "other" },
-    { "identifier": "https://github.com/canigo-world/visa-rules", "relation": "isSupplementTo", "resource_type": "dataset" }
+    {
+      "identifier": "https://canigo.world",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/canigo-world/visa-rules",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    }
   ],
   "language": "eng"
 }

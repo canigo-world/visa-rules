@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24784769.svg)](https://doi.org/10.5281/zenodo.24784769)
 
-> **Snapshot as of 3 December 2026 — preview release.** Rules change often. The data is provided **as is, without any warranty**, for information only; it is not legal or immigration advice, and entry decisions are made by border authorities. Always check the official source or the embassy before travelling. The always-current version of every rule is on **[canigo.world](https://canigo.world)**.
+> **Snapshot as of 3 December 2026 — preview release.** This is a research compilation published for informational and research purposes; it makes no claim to accuracy, completeness or currency. Rules change often. The data is provided **as is, without any warranty**, for information only; it is not legal or immigration advice, and entry decisions are made by border authorities. Always check the official source or the embassy before travelling. The always-current version of every rule is on **[canigo.world](https://canigo.world)**.
 
 A compilation of entry rules for ordinary-passport tourists, collected from official government sources: legal acts, immigration services and official e-visa / ETA portals. Each row links to the specific page or act the rule was taken from, together with the date it was last checked, so every row can be verified at its source.
 
@@ -34,6 +34,6 @@ Country names follow ISO 3166-1. Coverage is deepest for the passports of Russia
 
 ## По-русски
 
-> **Снимок на 3 декабря 2026 года, предварительная версия.** Правила часто меняются. Данные предоставляются «как есть», без гарантий, только для информации; это не юридическая и не миграционная консультация, решение о въезде принимает пограничная служба. Перед поездкой сверяйтесь с официальным источником или посольством. Актуальная версия каждого правила — на **[canigo.world](https://canigo.world)**.
+> **Снимок на 3 декабря 2026 года, предварительная версия.** Это исследовательская подборка, опубликованная в информационных и исследовательских целях; она не претендует на точность, полноту и актуальность. Правила часто меняются. Данные предоставляются «как есть», без гарантий, только для информации; это не юридическая и не миграционная консультация, решение о въезде принимает пограничная служба. Перед поездкой сверяйтесь с официальным источником или посольством. Актуальная версия каждого правила — на **[canigo.world](https://canigo.world)**.
 
 Подборка правил въезда для туристов с обычным паспортом, собранная по официальным государственным источникам: правовым актам, сайтам миграционных служб и официальным порталам e-visa / ETA. В каждой строке — ссылка на конкретную страницу или акт и дата последней проверки. Составитель — **[CanIGo](https://canigo.world)**. Лицензия CC BY 4.0, с указанием «Данные: CanIGo (canigo.world)».
