@@ -1,56 +1,37 @@
-# Visa rules from official sources — open dataset
+# Visa rules with official sources — open dataset (preview)
 
-> **Snapshot as of 3 December 2026.** Rules change — the always-current version of every rule is on **[canigo.world](https://canigo.world)**.
+> **Snapshot as of 3 December 2026 — preview release.** Rules change often. The data is provided **as is, without any warranty**, for information only; it is not legal or immigration advice, and entry decisions are made by border authorities. Always check the official source or the embassy before travelling. The always-current version of every rule is on **[canigo.world](https://canigo.world)**.
 
-Entry rules for ordinary-passport tourists, **every row backed by an official government source**: a ministry of foreign affairs, an immigration service, an official gazette or an official e-visa / ETA portal. No visa aggregators, no "visa services", no scraped third-party tables — if there is no official page for a rule, it is not in this dataset.
+A compilation of entry rules for ordinary-passport tourists, collected from official government sources: legal acts, immigration services and official e-visa / ETA portals. Each row links to the specific page or act the rule was taken from, together with the date it was last checked, so every row can be verified at its source.
 
-Maintained by **[CanIGo](https://canigo.world)** — a visa and travel guide for travellers from Russia, Kazakhstan, Uzbekistan, Kyrgyzstan, Belarus and their neighbours. The live, human-readable version of every row (with conditions, health and safety notes, flights and seasons) is linked in the `canigo_page` column.
+Compiled by **[CanIGo](https://canigo.world)** — a visa and travel guide for travellers from Russia, Kazakhstan, Uzbekistan, Kyrgyzstan, Belarus and neighbouring countries. Each row also links to the matching page on canigo.world (`canigo_page`), with conditions and travel context.
 
-## Files
+## File
 
-| File | Rows | What |
-|---|---|---|
-| [`data/visa-rules-official.csv`](data/visa-rules-official.csv) | 840 | Passport → destination: regime, maximum stay, the official source and its URL, the date we last checked it |
-| [`data/digital-nomad-visas.json`](data/digital-nomad-visas.json) | 26 | Digital-nomad / remote-work visa programmes, each verified on the programme's official page |
-
-### `visa-rules-official.csv`
+[`data/visa-rules-official.csv`](data/visa-rules-official.csv) — 726 passport → destination rules.
 
 | Column | Meaning |
 |---|---|
-| `passport_iso`, `passport` | Passport (ISO 3166-1 alpha-2, English name) |
-| `destination_iso`, `destination` | Destination country |
+| `passport_iso`, `passport` | Passport (ISO 3166-1 alpha-2 code, English name) |
+| `destination_iso`, `destination` | Destination (ISO 3166-1 alpha-2 code, English name) |
 | `regime` | `VISA_FREE`, `ETA` (electronic travel authorisation that is not a visa), `E_VISA`, `VISA_ON_ARRIVAL`, `VISA_REQUIRED`, `NO_ADMISSION` |
-| `max_stay_days` | Maximum stay per entry, when the official source states it |
-| `official_source`, `official_source_url` | The government page or act the row is taken from |
-| `last_checked` | When that page was last checked (YYYY-MM-DD) |
-| `canigo_page` | The same rule on canigo.world, with context |
+| `max_stay_days` | Maximum stay per entry, where the source states it |
+| `official_source`, `official_source_url` | The legal act or page the rule was taken from |
+| `last_checked` | Date the source was last checked (YYYY-MM-DD) |
+| `canigo_page` | The same rule on canigo.world |
 
-Coverage is deepest for the passports of Russia, Kazakhstan, Belarus, Ukraine, Uzbekistan, Kyrgyzstan, Tajikistan, Turkmenistan, Azerbaijan, Armenia, Moldova and Georgia; rules that a destination publishes for all nationalities at once (e.g. the UK ETA list, Georgia's visa-free list) appear for every passport they name.
+Only rows whose source link points to a specific page or legal act are included. Rows that could only be traced to the general front page of an authority's website are left out of this release.
 
-## How it is built
-
-1. **Official sources only.** Each rule comes from a parser over one official page or legal act, or from a manual check against the official page. The URL in the row is that page.
-2. **Watched.** The official pages behind the rules are re-read regularly by our parsers and a page watchdog; when the part of a page that holds a rule changes, the rule is re-checked.
-3. **Newest rule wins.** When two official sources disagree, the more recent one is used; older agreements count only if nothing newer replaced them.
-
-Rules change. Always confirm with the official source (or the embassy) before you travel — that is exactly why every row carries its URL and check date.
-
-## Disclaimer
-
-The data is provided **as is, without any warranty**, for information only. It is not legal or immigration advice. Entry decisions are made by border authorities; always check the official source or the embassy before travelling.
+Country names follow ISO 3166-1. Coverage is deepest for the passports of Russia, Kazakhstan, Belarus, Ukraine, Uzbekistan, Kyrgyzstan, Tajikistan, Turkmenistan, Azerbaijan, Armenia, Moldova and Georgia. Rules that a destination publishes for many nationalities at once (e.g. the UK ETA list, Georgia's visa-free list, the EU visa regulation) appear for every passport they name.
 
 ## Licence
 
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Use it freely, including commercially, with attribution: **"Data: CanIGo (canigo.world)"** with a link to https://canigo.world.
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Attribution: **"Data: CanIGo (canigo.world)"** with a link to https://canigo.world.
 
 ---
 
 ## По-русски
 
-> **Снимок на 3 декабря 2026 года.** Правила меняются — актуальная версия каждого правила на **[canigo.world](https://canigo.world)**.
+> **Снимок на 3 декабря 2026 года, предварительная версия.** Правила часто меняются. Данные предоставляются «как есть», без гарантий, только для информации; это не юридическая и не миграционная консультация, решение о въезде принимает пограничная служба. Перед поездкой сверяйтесь с официальным источником или посольством. Актуальная версия каждого правила — на **[canigo.world](https://canigo.world)**.
 
-Открытый набор данных о визовом режиме, где **каждая строка подтверждена официальным государственным источником**: МИД, миграционной службой, официальным правовым порталом или государственным порталом e-visa / ETA. Без визовых агрегаторов и сторонних таблиц: если официальной страницы нет — правила в наборе нет.
-
-Ведёт **[CanIGo](https://canigo.world)** — справочник по визам и путешествиям для граждан России, Казахстана, Узбекистана, Кыргызстана, Беларуси и соседних стран. Полная версия каждого правила (условия, безопасность, здоровье, перелёты, сезоны) — по ссылке в колонке `canigo_page`.
-
-Данные предоставляются «как есть», без гарантий, и не являются юридической или миграционной консультацией; решение о въезде принимает пограничная служба. Перед поездкой всегда сверяйтесь с официальным источником — поэтому в каждой строке есть ссылка и дата проверки. Лицензия CC BY 4.0, с указанием «Данные: CanIGo (canigo.world)».
+Подборка правил въезда для туристов с обычным паспортом, собранная по официальным государственным источникам: правовым актам, сайтам миграционных служб и официальным порталам e-visa / ETA. В каждой строке — ссылка на конкретную страницу или акт и дата последней проверки. Составитель — **[CanIGo](https://canigo.world)**. Лицензия CC BY 4.0, с указанием «Данные: CanIGo (canigo.world)».
