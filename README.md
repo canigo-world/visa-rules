@@ -1,5 +1,7 @@
 # Visa rules from official sources — open dataset
 
+> **Snapshot as of 3 December 2026.** Rules change — the always-current version of every rule is on **[canigo.world](https://canigo.world)**.
+
 Entry rules for ordinary-passport tourists, **every row backed by an official government source**: a ministry of foreign affairs, an immigration service, an official gazette or an official e-visa / ETA portal. No visa aggregators, no "visa services", no scraped third-party tables — if there is no official page for a rule, it is not in this dataset.
 
 Maintained by **[CanIGo](https://canigo.world)** — a visa and travel guide for travellers from Russia, Kazakhstan, Uzbekistan, Kyrgyzstan, Belarus and their neighbours. The live, human-readable version of every row (with conditions, health and safety notes, flights and seasons) is linked in the `canigo_page` column.
@@ -40,6 +42,8 @@ Rules change. Always confirm with the official source (or the embassy) before yo
 ---
 
 ## По-русски
+
+> **Снимок на 3 декабря 2026 года.** Правила меняются — актуальная версия каждого правила на **[canigo.world](https://canigo.world)**.
 
 Открытый набор данных о визовом режиме, где **каждая строка подтверждена официальным государственным источником**: МИД, миграционной службой, официальным правовым порталом или государственным порталом e-visa / ETA. Без визовых агрегаторов и сторонних таблиц: если официальной страницы нет — правила в наборе нет.
 

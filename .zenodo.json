@@ -1,0 +1,13 @@
+{
+  "title": "Visa rules from official sources (CanIGo open dataset)",
+  "upload_type": "dataset",
+  "description": "<p>Entry rules for ordinary-passport tourists, every row backed by an official government source (ministry of foreign affairs, immigration service, official gazette or official e-visa / ETA portal). No visa aggregators or third-party tables. 843 passport → destination rules with regime, maximum stay, source URL and last-checked date, plus 26 digital-nomad visa programmes verified on their official pages.</p><p>Maintained by CanIGo — <a href=\"https://canigo.world\">https://canigo.world</a>, a visa and travel guide for travellers from Russia, Kazakhstan, Uzbekistan, Kyrgyzstan, Belarus and neighbouring countries.</p>",
+  "creators": [{ "name": "CanIGo" }],
+  "license": "cc-by-4.0",
+  "keywords": ["visa", "visa requirements", "travel", "open data", "digital nomad visa", "border", "immigration"],
+  "related_identifiers": [
+    { "identifier": "https://canigo.world", "relation": "isDocumentedBy", "resource_type": "other" },
+    { "identifier": "https://github.com/canigo-world/visa-rules", "relation": "isSupplementTo", "resource_type": "dataset" }
+  ],
+  "language": "eng"
+}
