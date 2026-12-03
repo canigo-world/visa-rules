@@ -1,5 +1,7 @@
 # Visa rules with official sources — open dataset (preview)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24784769.svg)](https://doi.org/10.5281/zenodo.24784769)
+
 > **Snapshot as of 3 December 2026 — preview release.** Rules change often. The data is provided **as is, without any warranty**, for information only; it is not legal or immigration advice, and entry decisions are made by border authorities. Always check the official source or the embassy before travelling. The always-current version of every rule is on **[canigo.world](https://canigo.world)**.
 
 A compilation of entry rules for ordinary-passport tourists, collected from official government sources: legal acts, immigration services and official e-visa / ETA portals. Each row links to the specific page or act the rule was taken from, together with the date it was last checked, so every row can be verified at its source.
