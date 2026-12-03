@@ -1,0 +1,844 @@
+passport_iso,passport,destination_iso,destination,regime,max_stay_days,official_source,official_source_url,last_checked,canigo_page
+AD,Andorra,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+AD,Andorra,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+AE,United Arab Emirates,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+AE,United Arab Emirates,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+AF,Afghanistan,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+AG,Antigua and Barbuda,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+AG,Antigua and Barbuda,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+AL,Albania,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+AL,Albania,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+AM,Armenia,AT,Austria,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/armenia/austria
+AM,Armenia,BE,Belgium,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/armenia/belgium
+AM,Armenia,BG,Bulgaria,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/armenia/bulgaria
+AM,Armenia,CH,Switzerland,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/armenia/switzerland
+AM,Armenia,CV,Cabo Verde,VISA_REQUIRED,,"Cabo Verde — EASE (lista de países, visto prévio)",https://www.ease.gov.cv/,2026-12-02,https://canigo.world/ru/travel/armenia/cabo-verde
+AM,Armenia,CZ,Czechia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/armenia/czechia
+AM,Armenia,DE,Germany,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/armenia/germany
+AM,Armenia,DJ,Djibouti,E_VISA,30,Republic of Djibouti — official eVisa portal,https://evisa.gouv.dj/,2026-12-02,https://canigo.world/ru/travel/armenia/djibouti
+AM,Armenia,DK,Denmark,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/armenia/denmark
+AM,Armenia,EE,Estonia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/armenia/estonia
+AM,Armenia,ES,Spain,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/armenia/spain
+AM,Armenia,FI,Finland,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/armenia/finland
+AM,Armenia,FR,France,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/armenia/france
+AM,Armenia,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/ru/travel/armenia/united-kingdom
+AM,Armenia,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/ru/travel/armenia/georgia
+AM,Armenia,GR,Greece,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/armenia/greece
+AM,Armenia,HR,Croatia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/armenia/croatia
+AM,Armenia,HU,Hungary,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/armenia/hungary
+AM,Armenia,IS,Iceland,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/armenia/iceland
+AM,Armenia,IT,Italy,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/armenia/italy
+AM,Armenia,JO,Jordan,VISA_ON_ARRIVAL,90,Government of Jordan — Travel Visas (jordan.gov.jo),https://jordan.gov.jo/EN/Pages/Travel_Visas,2026-12-02,https://canigo.world/ru/travel/armenia/jordan
+AM,Armenia,LI,Liechtenstein,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/armenia/liechtenstein
+AM,Armenia,LT,Lithuania,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/armenia/lithuania
+AM,Armenia,LU,Luxembourg,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/armenia/luxembourg
+AM,Armenia,LV,Latvia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/armenia/latvia
+AM,Armenia,MT,Malta,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/armenia/malta
+AM,Armenia,MV,Maldives,VISA_ON_ARRIVAL,30,Maldives Immigration (IMUGA),https://imuga.immigration.gov.mv/,2026-12-02,https://canigo.world/ru/travel/armenia/maldives
+AM,Armenia,NI,Nicaragua,VISA_REQUIRED,,Nicaragua — Dirección de Migración (Decreto 002-2026),https://www.migob.gob.ni/migracion/,2026-12-02,https://canigo.world/ru/travel/armenia/nicaragua
+AM,Armenia,NL,The Netherlands,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/armenia/the-netherlands
+AM,Armenia,NO,Norway,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/armenia/norway
+AM,Armenia,OM,Oman,VISA_FREE,14,Royal Oman Police — visa-free entry list,https://www.rop.gov.om/,2026-12-02,https://canigo.world/ru/travel/armenia/oman
+AM,Armenia,PL,Poland,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/armenia/poland
+AM,Armenia,PT,Portugal,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/armenia/portugal
+AM,Armenia,QA,Qatar,VISA_ON_ARRIVAL,90,Visit Qatar / Hayya (visitqatar.com),https://visitqatar.com/intl-en/plan-your-trip/visas,2026-12-02,https://canigo.world/ru/travel/armenia/qatar
+AM,Armenia,RO,Romania,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/armenia/romania
+AM,Armenia,RW,Rwanda,VISA_ON_ARRIVAL,30,Rwanda — Directorate General of Immigration (migration.gov.rw),https://www.migration.gov.rw/visa/visitors-visa,2026-12-02,https://canigo.world/ru/travel/armenia/rwanda
+AM,Armenia,SC,Seychelles,ETA,90,Seychelles Electronic Border System (ics.gov.sc),https://seychelles.govtas.com/en,2026-12-02,https://canigo.world/ru/travel/armenia/seychelles
+AM,Armenia,SE,Sweden,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/armenia/sweden
+AM,Armenia,SI,Slovenia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/armenia/slovenia
+AM,Armenia,SK,Slovakia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/armenia/slovakia
+AM,Armenia,SO,Somalia,E_VISA,30,Somalia Immigration & Citizenship Agency (eVisa),https://evisa.gov.so/,2026-12-02,https://canigo.world/ru/travel/armenia/somalia
+AM,Armenia,SR,Suriname,E_VISA,90,"Suriname — e-Visa (VFS, официальный портал)",https://suriname.vfsevisa.com/,2026-12-02,https://canigo.world/ru/travel/armenia/suriname
+AO,Angola,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+AR,Argentina,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+AR,Argentina,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+AT,Austria,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+AT,Austria,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+AU,Australia,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+AU,Australia,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+AW,Aruba,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+AZ,Azerbaijan,AT,Austria,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/azerbaijan/austria
+AZ,Azerbaijan,BE,Belgium,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/azerbaijan/belgium
+AZ,Azerbaijan,BG,Bulgaria,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/azerbaijan/bulgaria
+AZ,Azerbaijan,CH,Switzerland,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/azerbaijan/switzerland
+AZ,Azerbaijan,CV,Cabo Verde,VISA_REQUIRED,,"Cabo Verde — EASE (lista de países, visto prévio)",https://www.ease.gov.cv/,2026-12-02,https://canigo.world/ru/travel/azerbaijan/cabo-verde
+AZ,Azerbaijan,CZ,Czechia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/azerbaijan/czechia
+AZ,Azerbaijan,DE,Germany,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/azerbaijan/germany
+AZ,Azerbaijan,DJ,Djibouti,E_VISA,30,Republic of Djibouti — official eVisa portal,https://evisa.gouv.dj/,2026-12-02,https://canigo.world/ru/travel/azerbaijan/djibouti
+AZ,Azerbaijan,DK,Denmark,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/azerbaijan/denmark
+AZ,Azerbaijan,EE,Estonia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/azerbaijan/estonia
+AZ,Azerbaijan,ES,Spain,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/azerbaijan/spain
+AZ,Azerbaijan,FI,Finland,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/azerbaijan/finland
+AZ,Azerbaijan,FR,France,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/azerbaijan/france
+AZ,Azerbaijan,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/ru/travel/azerbaijan/united-kingdom
+AZ,Azerbaijan,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/ru/travel/azerbaijan/georgia
+AZ,Azerbaijan,GR,Greece,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/azerbaijan/greece
+AZ,Azerbaijan,HR,Croatia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/azerbaijan/croatia
+AZ,Azerbaijan,HU,Hungary,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/azerbaijan/hungary
+AZ,Azerbaijan,IS,Iceland,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/azerbaijan/iceland
+AZ,Azerbaijan,IT,Italy,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/azerbaijan/italy
+AZ,Azerbaijan,JO,Jordan,VISA_ON_ARRIVAL,90,Government of Jordan — Travel Visas (jordan.gov.jo),https://jordan.gov.jo/EN/Pages/Travel_Visas,2026-12-02,https://canigo.world/ru/travel/azerbaijan/jordan
+AZ,Azerbaijan,LI,Liechtenstein,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/azerbaijan/liechtenstein
+AZ,Azerbaijan,LT,Lithuania,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/azerbaijan/lithuania
+AZ,Azerbaijan,LU,Luxembourg,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/azerbaijan/luxembourg
+AZ,Azerbaijan,LV,Latvia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/azerbaijan/latvia
+AZ,Azerbaijan,ME,Montenegro,VISA_REQUIRED,,Montenegro — Ministry of Foreign Affairs (gov.me),https://www.gov.me/en/mvp,2026-12-02,https://canigo.world/ru/travel/azerbaijan/montenegro
+AZ,Azerbaijan,MT,Malta,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/azerbaijan/malta
+AZ,Azerbaijan,MV,Maldives,VISA_ON_ARRIVAL,30,Maldives Immigration (IMUGA),https://imuga.immigration.gov.mv/,2026-12-02,https://canigo.world/ru/travel/azerbaijan/maldives
+AZ,Azerbaijan,NI,Nicaragua,VISA_REQUIRED,,Nicaragua — Dirección de Migración (Decreto 002-2026),https://www.migob.gob.ni/migracion/,2026-12-02,https://canigo.world/ru/travel/azerbaijan/nicaragua
+AZ,Azerbaijan,NL,The Netherlands,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/azerbaijan/the-netherlands
+AZ,Azerbaijan,NO,Norway,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/azerbaijan/norway
+AZ,Azerbaijan,OM,Oman,VISA_FREE,14,Royal Oman Police — visa-free entry list,https://www.rop.gov.om/,2026-12-02,https://canigo.world/ru/travel/azerbaijan/oman
+AZ,Azerbaijan,PL,Poland,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/azerbaijan/poland
+AZ,Azerbaijan,PT,Portugal,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/azerbaijan/portugal
+AZ,Azerbaijan,QA,Qatar,VISA_ON_ARRIVAL,30,Visit Qatar / Hayya (visitqatar.com),https://visitqatar.com/intl-en/plan-your-trip/visas,2026-12-02,https://canigo.world/ru/travel/azerbaijan/qatar
+AZ,Azerbaijan,RO,Romania,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/azerbaijan/romania
+AZ,Azerbaijan,RW,Rwanda,VISA_ON_ARRIVAL,30,Rwanda — Directorate General of Immigration (migration.gov.rw),https://www.migration.gov.rw/visa/visitors-visa,2026-12-02,https://canigo.world/ru/travel/azerbaijan/rwanda
+AZ,Azerbaijan,SC,Seychelles,ETA,90,Seychelles Electronic Border System (ics.gov.sc),https://seychelles.govtas.com/en,2026-12-02,https://canigo.world/ru/travel/azerbaijan/seychelles
+AZ,Azerbaijan,SE,Sweden,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/azerbaijan/sweden
+AZ,Azerbaijan,SI,Slovenia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/azerbaijan/slovenia
+AZ,Azerbaijan,SK,Slovakia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/azerbaijan/slovakia
+AZ,Azerbaijan,SO,Somalia,E_VISA,30,Somalia Immigration & Citizenship Agency (eVisa),https://evisa.gov.so/,2026-12-02,https://canigo.world/ru/travel/azerbaijan/somalia
+AZ,Azerbaijan,SR,Suriname,E_VISA,90,"Suriname — e-Visa (VFS, официальный портал)",https://suriname.vfsevisa.com/,2026-12-02,https://canigo.world/ru/travel/azerbaijan/suriname
+AZ,Azerbaijan,TZ,Tanzania,VISA_ON_ARRIVAL,90,Tanzania Immigration Services (eVisa),https://visa.immigration.go.tz/,2026-12-02,https://canigo.world/ru/travel/azerbaijan/tanzania
+BA,Bosnia and Herzegovina,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+BA,Bosnia and Herzegovina,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+BB,Barbados,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+BB,Barbados,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+BD,Bangladesh,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+BE,Belgium,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+BE,Belgium,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+BF,Burkina Faso,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+BG,Bulgaria,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+BG,Bulgaria,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+BH,Bahrain,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+BH,Bahrain,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+BI,Burundi,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+BJ,Benin,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+BM,Bermuda,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+BN,Brunei,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+BN,Brunei,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+BO,Bolivia,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+BQ,"Bonaire, Saint Eustatius and Saba",GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+BR,Brazil,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+BR,Brazil,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+BS,Bahamas,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+BS,Bahamas,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+BT,Bhutan,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+BW,Botswana,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+BW,Botswana,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+BY,Belarus,AT,Austria,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/belarus/austria
+BY,Belarus,BE,Belgium,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/belarus/belgium
+BY,Belarus,BG,Bulgaria,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/belarus/bulgaria
+BY,Belarus,CH,Switzerland,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/belarus/switzerland
+BY,Belarus,CV,Cabo Verde,VISA_REQUIRED,,"Cabo Verde — EASE (lista de países, visto prévio)",https://www.ease.gov.cv/,2026-12-02,https://canigo.world/ru/travel/belarus/cabo-verde
+BY,Belarus,CZ,Czechia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/belarus/czechia
+BY,Belarus,DE,Germany,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/belarus/germany
+BY,Belarus,DJ,Djibouti,E_VISA,30,Republic of Djibouti — official eVisa portal,https://evisa.gouv.dj/,2026-12-02,https://canigo.world/ru/travel/belarus/djibouti
+BY,Belarus,DK,Denmark,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/belarus/denmark
+BY,Belarus,EE,Estonia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/belarus/estonia
+BY,Belarus,ES,Spain,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/belarus/spain
+BY,Belarus,FI,Finland,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/belarus/finland
+BY,Belarus,FR,France,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/belarus/france
+BY,Belarus,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/ru/travel/belarus/united-kingdom
+BY,Belarus,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/ru/travel/belarus/georgia
+BY,Belarus,GR,Greece,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/belarus/greece
+BY,Belarus,HK,Hong Kong,VISA_FREE,30,immd.gov.hk,https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html,2026-12-01,https://canigo.world/ru/travel/belarus/hong-kong
+BY,Belarus,HR,Croatia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/belarus/croatia
+BY,Belarus,HU,Hungary,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/belarus/hungary
+BY,Belarus,ID,Indonesia,VISA_FREE,30,Indonesia Immigration (Permenkumham 10/2026),https://www.imigrasi.go.id/,2026-12-02,https://canigo.world/ru/travel/belarus/indonesia
+BY,Belarus,IS,Iceland,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/belarus/iceland
+BY,Belarus,IT,Italy,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/belarus/italy
+BY,Belarus,JO,Jordan,VISA_ON_ARRIVAL,90,Government of Jordan — Travel Visas (jordan.gov.jo),https://jordan.gov.jo/EN/Pages/Travel_Visas,2026-12-02,https://canigo.world/ru/travel/belarus/jordan
+BY,Belarus,LI,Liechtenstein,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/belarus/liechtenstein
+BY,Belarus,LT,Lithuania,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/belarus/lithuania
+BY,Belarus,LU,Luxembourg,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/belarus/luxembourg
+BY,Belarus,ME,Montenegro,VISA_REQUIRED,,VFS Global — официальный партнёр посольства Черногории,https://visa.vfsglobal.com/blr/ru/mne/,2026-11-20,https://canigo.world/ru/travel/belarus/montenegro
+BY,Belarus,MM,Myanmar,E_VISA,28,Myanmar — official eVisa (evisa.moip.gov.mm),https://evisa.moip.gov.mm/,2026-12-02,https://canigo.world/ru/travel/belarus/myanmar
+BY,Belarus,MT,Malta,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/belarus/malta
+BY,Belarus,MV,Maldives,VISA_ON_ARRIVAL,30,Maldives Immigration (IMUGA),https://imuga.immigration.gov.mv/,2026-12-02,https://canigo.world/ru/travel/belarus/maldives
+BY,Belarus,NI,Nicaragua,VISA_FREE,90,Nicaragua — Dirección de Migración (Decreto 002-2026),https://www.migob.gob.ni/migracion/,2026-12-02,https://canigo.world/ru/travel/belarus/nicaragua
+BY,Belarus,NL,The Netherlands,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/belarus/the-netherlands
+BY,Belarus,NO,Norway,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/belarus/norway
+BY,Belarus,OM,Oman,VISA_FREE,30,fm.gov.om,https://www.fm.gov.om/en/39389/,2026-12-01,https://canigo.world/ru/travel/belarus/oman
+BY,Belarus,PE,Peru,VISA_FREE,183,Perú — Superintendencia Nacional de Migraciones (D.L. 1582),https://www.gob.pe/migraciones,2026-12-02,https://canigo.world/ru/travel/belarus/peru
+BY,Belarus,PL,Poland,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/belarus/poland
+BY,Belarus,PT,Portugal,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/belarus/portugal
+BY,Belarus,RO,Romania,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/belarus/romania
+BY,Belarus,RW,Rwanda,VISA_ON_ARRIVAL,30,Rwanda — Directorate General of Immigration (migration.gov.rw),https://www.migration.gov.rw/visa/visitors-visa,2026-12-02,https://canigo.world/ru/travel/belarus/rwanda
+BY,Belarus,SC,Seychelles,ETA,90,Seychelles Electronic Border System (ics.gov.sc),https://seychelles.govtas.com/en,2026-12-02,https://canigo.world/ru/travel/belarus/seychelles
+BY,Belarus,SE,Sweden,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/belarus/sweden
+BY,Belarus,SI,Slovenia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/belarus/slovenia
+BY,Belarus,SK,Slovakia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/belarus/slovakia
+BY,Belarus,SO,Somalia,E_VISA,30,Somalia Immigration & Citizenship Agency (eVisa),https://evisa.gov.so/,2026-12-02,https://canigo.world/ru/travel/belarus/somalia
+BY,Belarus,SR,Suriname,E_VISA,90,"Suriname — e-Visa (VFS, официальный портал)",https://suriname.vfsevisa.com/,2026-12-02,https://canigo.world/ru/travel/belarus/suriname
+BY,Belarus,VN,Vietnam,VISA_FREE,30,vietnam.mfa.gov.by,https://vietnam.mfa.gov.by/en/embassy/news/f5f4061212b78e80.html,2026-11-30,https://canigo.world/ru/travel/belarus/vietnam
+BZ,Belize,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+BZ,Belize,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+CA,Canada,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+CA,Canada,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+CD,Democratic Republic of the Congo,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+CF,Central African Republic,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+CG,Republic of the Congo,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+CH,Switzerland,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+CH,Switzerland,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+CI,Ivory Coast,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+CL,Chile,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+CM,Cameroon,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+CN,China,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+CO,Colombia,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+CO,Colombia,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+CR,Costa Rica,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+CR,Costa Rica,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+CU,Cuba,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+CV,Cabo Verde,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+CW,Curacao,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+CY,Cyprus,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+CY,Cyprus,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+CZ,Czechia,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+CZ,Czechia,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+DE,Germany,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+DE,Germany,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+DJ,Djibouti,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+DK,Denmark,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+DK,Denmark,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+DM,Dominica,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+DO,Dominican Republic,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+DO,Dominican Republic,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+DZ,Algeria,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+EC,Ecuador,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+EC,Ecuador,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+EE,Estonia,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+EE,Estonia,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+EG,Egypt,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+ER,Eritrea,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+ES,Spain,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+ES,Spain,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+ET,Ethiopia,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+FI,Finland,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+FI,Finland,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+FJ,Fiji,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+FK,Falkland Islands,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+FM,Micronesia,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+FO,Faroe Islands,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+FR,France,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+FR,France,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+GA,Gabon,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+GB,United Kingdom,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+GD,Grenada,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+GE,Georgia,AT,Austria,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/georgia/austria
+GE,Georgia,BE,Belgium,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/georgia/belgium
+GE,Georgia,BG,Bulgaria,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/georgia/bulgaria
+GE,Georgia,CH,Switzerland,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/georgia/switzerland
+GE,Georgia,CZ,Czechia,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/georgia/czechia
+GE,Georgia,DE,Germany,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/georgia/germany
+GE,Georgia,DJ,Djibouti,E_VISA,30,Republic of Djibouti — official eVisa portal,https://evisa.gouv.dj/,2026-12-02,https://canigo.world/ru/travel/georgia/djibouti
+GE,Georgia,DK,Denmark,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/georgia/denmark
+GE,Georgia,DO,Dominican Republic,VISA_FREE,30,Rep. Dominicana — Migración (e-Ticket),https://eticket.migracion.gob.do/,2026-12-02,https://canigo.world/ru/travel/georgia/dominican-republic
+GE,Georgia,EE,Estonia,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/georgia/estonia
+GE,Georgia,ES,Spain,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/georgia/spain
+GE,Georgia,FI,Finland,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/georgia/finland
+GE,Georgia,FR,France,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/georgia/france
+GE,Georgia,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/ru/travel/georgia/united-kingdom
+GE,Georgia,GR,Greece,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/georgia/greece
+GE,Georgia,HR,Croatia,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/georgia/croatia
+GE,Georgia,HU,Hungary,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/georgia/hungary
+GE,Georgia,IS,Iceland,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/georgia/iceland
+GE,Georgia,IT,Italy,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/georgia/italy
+GE,Georgia,JO,Jordan,VISA_ON_ARRIVAL,90,Government of Jordan — Travel Visas (jordan.gov.jo),https://jordan.gov.jo/EN/Pages/Travel_Visas,2026-12-02,https://canigo.world/ru/travel/georgia/jordan
+GE,Georgia,LI,Liechtenstein,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/georgia/liechtenstein
+GE,Georgia,LT,Lithuania,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/georgia/lithuania
+GE,Georgia,LU,Luxembourg,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/georgia/luxembourg
+GE,Georgia,LV,Latvia,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/georgia/latvia
+GE,Georgia,MT,Malta,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/georgia/malta
+GE,Georgia,MV,Maldives,VISA_ON_ARRIVAL,30,Maldives Immigration (IMUGA),https://imuga.immigration.gov.mv/,2026-12-02,https://canigo.world/ru/travel/georgia/maldives
+GE,Georgia,NI,Nicaragua,VISA_REQUIRED,,Nicaragua — Dirección de Migración (Decreto 002-2026),https://www.migob.gob.ni/migracion/,2026-12-02,https://canigo.world/ru/travel/georgia/nicaragua
+GE,Georgia,NL,The Netherlands,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/georgia/the-netherlands
+GE,Georgia,NO,Norway,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/georgia/norway
+GE,Georgia,OM,Oman,VISA_FREE,14,Royal Oman Police — visa-free entry list,https://www.rop.gov.om/,2026-12-02,https://canigo.world/ru/travel/georgia/oman
+GE,Georgia,PL,Poland,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/georgia/poland
+GE,Georgia,PT,Portugal,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/georgia/portugal
+GE,Georgia,RO,Romania,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/georgia/romania
+GE,Georgia,RW,Rwanda,VISA_ON_ARRIVAL,30,Rwanda — Directorate General of Immigration (migration.gov.rw),https://www.migration.gov.rw/visa/visitors-visa,2026-12-02,https://canigo.world/ru/travel/georgia/rwanda
+GE,Georgia,SC,Seychelles,ETA,90,Seychelles Electronic Border System (ics.gov.sc),https://seychelles.govtas.com/en,2026-12-02,https://canigo.world/ru/travel/georgia/seychelles
+GE,Georgia,SE,Sweden,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/georgia/sweden
+GE,Georgia,SI,Slovenia,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/georgia/slovenia
+GE,Georgia,SK,Slovakia,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/georgia/slovakia
+GE,Georgia,SO,Somalia,E_VISA,30,Somalia Immigration & Citizenship Agency (eVisa),https://evisa.gov.so/,2026-12-02,https://canigo.world/ru/travel/georgia/somalia
+GE,Georgia,SR,Suriname,E_VISA,90,"Suriname — e-Visa (VFS, официальный портал)",https://suriname.vfsevisa.com/,2026-12-02,https://canigo.world/ru/travel/georgia/suriname
+GG,Guernsey,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+GH,Ghana,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+GI,Gibraltar,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+GL,Greenland,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+GM,Gambia,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+GN,Guinea,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+GQ,Equatorial Guinea,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+GR,Greece,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+GR,Greece,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+GT,Guatemala,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+GW,Guinea-Bissau,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+GY,Guyana,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+HK,Hong Kong,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+HN,Honduras,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+HN,Honduras,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+HR,Croatia,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+HR,Croatia,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+HT,Haiti,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+HU,Hungary,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+HU,Hungary,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+ID,Indonesia,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+IE,Ireland,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+IL,Israel,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+IL,Israel,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+IM,Isle of Man,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+IN,India,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+IQ,Iraq,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+IR,Iran,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+IS,Iceland,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+IS,Iceland,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+IT,Italy,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+IT,Italy,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+JE,Jersey,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+JM,Jamaica,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+JO,Jordan,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+JO,Jordan,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+JP,Japan,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+JP,Japan,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+KE,Kenya,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+KG,Kyrgyzstan,AT,Austria,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/austria
+KG,Kyrgyzstan,BE,Belgium,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/belgium
+KG,Kyrgyzstan,BG,Bulgaria,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/bulgaria
+KG,Kyrgyzstan,CH,Switzerland,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/switzerland
+KG,Kyrgyzstan,CV,Cabo Verde,VISA_REQUIRED,,"Cabo Verde — EASE (lista de países, visto prévio)",https://www.ease.gov.cv/,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/cabo-verde
+KG,Kyrgyzstan,CZ,Czechia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/czechia
+KG,Kyrgyzstan,DE,Germany,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/germany
+KG,Kyrgyzstan,DJ,Djibouti,E_VISA,30,Republic of Djibouti — official eVisa portal,https://evisa.gouv.dj/,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/djibouti
+KG,Kyrgyzstan,DK,Denmark,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/denmark
+KG,Kyrgyzstan,EE,Estonia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/estonia
+KG,Kyrgyzstan,ES,Spain,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/spain
+KG,Kyrgyzstan,FI,Finland,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/finland
+KG,Kyrgyzstan,FR,France,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/france
+KG,Kyrgyzstan,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/ru/travel/kyrgyzstan/united-kingdom
+KG,Kyrgyzstan,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/georgia
+KG,Kyrgyzstan,GR,Greece,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/greece
+KG,Kyrgyzstan,HR,Croatia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/croatia
+KG,Kyrgyzstan,HU,Hungary,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/hungary
+KG,Kyrgyzstan,IS,Iceland,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/iceland
+KG,Kyrgyzstan,IT,Italy,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/italy
+KG,Kyrgyzstan,JO,Jordan,VISA_ON_ARRIVAL,90,Government of Jordan — Travel Visas (jordan.gov.jo),https://jordan.gov.jo/EN/Pages/Travel_Visas,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/jordan
+KG,Kyrgyzstan,LI,Liechtenstein,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/liechtenstein
+KG,Kyrgyzstan,LT,Lithuania,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/lithuania
+KG,Kyrgyzstan,LU,Luxembourg,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/luxembourg
+KG,Kyrgyzstan,LV,Latvia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/latvia
+KG,Kyrgyzstan,MT,Malta,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/malta
+KG,Kyrgyzstan,MV,Maldives,VISA_ON_ARRIVAL,30,Maldives Immigration (IMUGA),https://imuga.immigration.gov.mv/,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/maldives
+KG,Kyrgyzstan,NI,Nicaragua,VISA_REQUIRED,,Nicaragua — Dirección de Migración (Decreto 002-2026),https://www.migob.gob.ni/migracion/,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/nicaragua
+KG,Kyrgyzstan,NL,The Netherlands,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/the-netherlands
+KG,Kyrgyzstan,NO,Norway,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/norway
+KG,Kyrgyzstan,OM,Oman,VISA_FREE,14,Royal Oman Police — visa-free entry list,https://www.rop.gov.om/,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/oman
+KG,Kyrgyzstan,PL,Poland,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/poland
+KG,Kyrgyzstan,PT,Portugal,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/portugal
+KG,Kyrgyzstan,RO,Romania,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/romania
+KG,Kyrgyzstan,RW,Rwanda,VISA_ON_ARRIVAL,30,Rwanda — Directorate General of Immigration (migration.gov.rw),https://www.migration.gov.rw/visa/visitors-visa,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/rwanda
+KG,Kyrgyzstan,SC,Seychelles,ETA,90,Seychelles Electronic Border System (ics.gov.sc),https://seychelles.govtas.com/en,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/seychelles
+KG,Kyrgyzstan,SE,Sweden,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/sweden
+KG,Kyrgyzstan,SI,Slovenia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/slovenia
+KG,Kyrgyzstan,SK,Slovakia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/slovakia
+KG,Kyrgyzstan,SO,Somalia,E_VISA,30,Somalia Immigration & Citizenship Agency (eVisa),https://evisa.gov.so/,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/somalia
+KG,Kyrgyzstan,SR,Suriname,E_VISA,90,"Suriname — e-Visa (VFS, официальный портал)",https://suriname.vfsevisa.com/,2026-12-02,https://canigo.world/ru/travel/kyrgyzstan/suriname
+KH,Cambodia,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+KI,Kiribati,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+KM,Comoros,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+KN,Saint Kitts and Nevis,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+KP,North Korea,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+KR,South Korea,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+KR,South Korea,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+KW,Kuwait,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+KW,Kuwait,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+KY,Cayman Islands,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+KZ,Kazakhstan,AD,Andorra,VISA_REQUIRED,,Правительство Андорры,https://www.govern.ad/afers-exteriors/item/14638-andorra-i-el-kazakhstan-signen-l-acord-per-a-l-exempcio-de-visats,2026-08-21,https://canigo.world/ru/travel/kazakhstan/andorra
+KZ,Kazakhstan,AG,Antigua and Barbuda,VISA_FREE,180,Antigua and Barbuda — Immigration,https://ab.gov.ag/,2026-12-02,https://canigo.world/ru/travel/kazakhstan/antigua-and-barbuda
+KZ,Kazakhstan,AM,Armenia,VISA_FREE,180,Armenia — Ministry of Foreign Affairs (mfa.am),https://www.mfa.am/en/visa/,2026-12-02,https://canigo.world/ru/travel/kazakhstan/armenia
+KZ,Kazakhstan,AR,Argentina,VISA_FREE,90,Argentina — Dirección Nacional de Migraciones,https://www.migraciones.gob.ar/,2026-12-02,https://canigo.world/ru/travel/kazakhstan/argentina
+KZ,Kazakhstan,AT,Austria,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kazakhstan/austria
+KZ,Kazakhstan,BD,Bangladesh,VISA_ON_ARRIVAL,30,Bangladesh — Department of Immigration & Passports,https://www.dip.gov.bd/,2026-12-02,https://canigo.world/ru/travel/kazakhstan/bangladesh
+KZ,Kazakhstan,BE,Belgium,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kazakhstan/belgium
+KZ,Kazakhstan,BG,Bulgaria,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kazakhstan/bulgaria
+KZ,Kazakhstan,BH,Bahrain,VISA_ON_ARRIVAL,30,Bahrain — eVisa (Immigration),https://www.evisa.gov.bh/,2026-12-02,https://canigo.world/ru/travel/kazakhstan/bahrain
+KZ,Kazakhstan,BI,Burundi,VISA_ON_ARRIVAL,30,Burundi — Immigration (PNPR),https://migration.gov.bi/,2026-12-02,https://canigo.world/ru/travel/kazakhstan/burundi
+KZ,Kazakhstan,CH,Switzerland,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kazakhstan/switzerland
+KZ,Kazakhstan,CI,Ivory Coast,ETA,90,Côte d'Ivoire — e-visa SNEDAI,https://snedai.com/e-visa/,2026-12-02,https://canigo.world/ru/travel/kazakhstan/ivory-coast
+KZ,Kazakhstan,CV,Cabo Verde,VISA_REQUIRED,,"Cabo Verde — EASE (lista de países, visto prévio)",https://www.ease.gov.cv/,2026-12-02,https://canigo.world/ru/travel/kazakhstan/cabo-verde
+KZ,Kazakhstan,CZ,Czechia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kazakhstan/czechia
+KZ,Kazakhstan,DE,Germany,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kazakhstan/germany
+KZ,Kazakhstan,DJ,Djibouti,E_VISA,30,Republic of Djibouti — official eVisa portal,https://evisa.gouv.dj/,2026-12-02,https://canigo.world/ru/travel/kazakhstan/djibouti
+KZ,Kazakhstan,DK,Denmark,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kazakhstan/denmark
+KZ,Kazakhstan,DM,Dominica,VISA_FREE,21,Правительство Доминики,https://dominica.gov.dm/services/passports-and-travel-documents-non-nationals/do-i-need-a-visa-to-enter-into-dominica,2026-08-21,https://canigo.world/ru/travel/kazakhstan/dominica
+KZ,Kazakhstan,DO,Dominican Republic,VISA_FREE,60,Rep. Dominicana — Migración (e-Ticket),https://eticket.migracion.gob.do/,2026-12-02,https://canigo.world/ru/travel/kazakhstan/dominican-republic
+KZ,Kazakhstan,EC,Ecuador,VISA_FREE,90,Ecuador — Cancillería,https://www.cancilleria.gob.ec/,2026-12-02,https://canigo.world/ru/travel/kazakhstan/ecuador
+KZ,Kazakhstan,EE,Estonia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kazakhstan/estonia
+KZ,Kazakhstan,EG,Egypt,VISA_REQUIRED,30,visa2egypt.gov.eg,https://visa2egypt.gov.eg/eVisa/FAQ?VISTK=NONE,2026-11-28,https://canigo.world/ru/travel/kazakhstan/egypt
+KZ,Kazakhstan,ES,Spain,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kazakhstan/spain
+KZ,Kazakhstan,FI,Finland,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kazakhstan/finland
+KZ,Kazakhstan,FM,Micronesia,VISA_FREE,30,Посольство Микронезии,https://fsmembassy.fm/faq/,2026-08-21,https://canigo.world/ru/travel/kazakhstan/micronesia
+KZ,Kazakhstan,FR,France,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kazakhstan/france
+KZ,Kazakhstan,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/ru/travel/kazakhstan/united-kingdom
+KZ,Kazakhstan,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/ru/travel/kazakhstan/georgia
+KZ,Kazakhstan,GR,Greece,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kazakhstan/greece
+KZ,Kazakhstan,GW,Guinea-Bissau,VISA_ON_ARRIVAL,90,Guiné-Bissau — Serviço de Migração,https://www.rai.gw/,2026-12-02,https://canigo.world/ru/travel/kazakhstan/guinea-bissau
+KZ,Kazakhstan,HR,Croatia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kazakhstan/croatia
+KZ,Kazakhstan,HT,Haiti,VISA_FREE,90,Посольство Гаити,https://www.haiti.org/tourist-visa/,2026-08-21,https://canigo.world/ru/travel/kazakhstan/haiti
+KZ,Kazakhstan,HU,Hungary,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kazakhstan/hungary
+KZ,Kazakhstan,ID,Indonesia,VISA_FREE,30,Иммиграция Индонезии (Permenkumham 10/2026),https://www.imigrasi.go.id/,2026-08-21,https://canigo.world/ru/travel/kazakhstan/indonesia
+KZ,Kazakhstan,IN,India,E_VISA,30,oq.gov.kz,https://oq.gov.kz/en/qazalemnews/1410,2026-12-03,https://canigo.world/ru/travel/kazakhstan/india
+KZ,Kazakhstan,IS,Iceland,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kazakhstan/iceland
+KZ,Kazakhstan,IT,Italy,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kazakhstan/italy
+KZ,Kazakhstan,JM,Jamaica,VISA_ON_ARRIVAL,30,"Jamaica — Passport, Immigration & Citizenship Agency",https://www.pica.gov.jm/,2026-12-02,https://canigo.world/ru/travel/kazakhstan/jamaica
+KZ,Kazakhstan,JO,Jordan,VISA_ON_ARRIVAL,90,Government of Jordan — Travel Visas (jordan.gov.jo),https://jordan.gov.jo/EN/Pages/Travel_Visas,2026-12-02,https://canigo.world/ru/travel/kazakhstan/jordan
+KZ,Kazakhstan,KE,Kenya,ETA,90,Kenya — Electronic Travel Authorisation (etakenya.go.ke),https://www.etakenya.go.ke/,2026-12-02,https://canigo.world/ru/travel/kazakhstan/kenya
+KZ,Kazakhstan,KH,Cambodia,VISA_ON_ARRIVAL,30,Cambodia — official eVisa,https://www.evisa.gov.kh/,2026-12-02,https://canigo.world/ru/travel/kazakhstan/cambodia
+KZ,Kazakhstan,KM,Comoros,VISA_ON_ARRIVAL,45,Comoros — Immigration (visa on arrival),https://www.gouvernement.km/,2026-12-02,https://canigo.world/ru/travel/kazakhstan/comoros
+KZ,Kazakhstan,KN,Saint Kitts and Nevis,ETA,90,eTA-портал Сент-Китса,https://www.knatravelform.kn/,2026-08-21,https://canigo.world/ru/travel/kazakhstan/saint-kitts-and-nevis
+KZ,Kazakhstan,KR,South Korea,ETA,30,South Korea — K-ETA (k-eta.go.kr),https://www.k-eta.go.kr/,2026-12-02,https://canigo.world/ru/travel/kazakhstan/south-korea
+KZ,Kazakhstan,LA,Laos,VISA_ON_ARRIVAL,30,Laos — official eVisa,https://laoevisa.gov.la/,2026-12-02,https://canigo.world/ru/travel/kazakhstan/laos
+KZ,Kazakhstan,LI,Liechtenstein,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kazakhstan/liechtenstein
+KZ,Kazakhstan,LK,Sri Lanka,ETA,30,Sri Lanka — Electronic Travel Authorization (eta.gov.lk),https://www.eta.gov.lk/,2026-12-02,https://canigo.world/ru/travel/kazakhstan/sri-lanka
+KZ,Kazakhstan,LT,Lithuania,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kazakhstan/lithuania
+KZ,Kazakhstan,LU,Luxembourg,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kazakhstan/luxembourg
+KZ,Kazakhstan,LV,Latvia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kazakhstan/latvia
+KZ,Kazakhstan,ME,Montenegro,VISA_REQUIRED,,Правительство Черногории,https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/kazakhstan,2026-11-20,https://canigo.world/ru/travel/kazakhstan/montenegro
+KZ,Kazakhstan,MG,Madagascar,VISA_ON_ARRIVAL,90,Madagascar — official eVisa,https://www.evisamada.gov.mg/,2026-12-02,https://canigo.world/ru/travel/kazakhstan/madagascar
+KZ,Kazakhstan,MH,Marshall Islands,VISA_ON_ARRIVAL,90,Marshall Islands — Immigration,https://rmigov.org/,2026-12-02,https://canigo.world/ru/travel/kazakhstan/marshall-islands
+KZ,Kazakhstan,MT,Malta,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kazakhstan/malta
+KZ,Kazakhstan,MV,Maldives,VISA_ON_ARRIVAL,30,Иммиграция Мальдив,https://www.immigration.gov.mv/visa/tourist-visa,2026-08-21,https://canigo.world/ru/travel/kazakhstan/maldives
+KZ,Kazakhstan,MZ,Mozambique,VISA_ON_ARRIVAL,30,Mozambique — eVisa (evisa.gov.mz),https://evisa.gov.mz/,2026-12-02,https://canigo.world/ru/travel/kazakhstan/mozambique
+KZ,Kazakhstan,NA,Namibia,VISA_ON_ARRIVAL,90,Namibia — eVisa (Ministry of Home Affairs),https://evisa.mha.gov.na/,2026-12-02,https://canigo.world/ru/travel/kazakhstan/namibia
+KZ,Kazakhstan,NI,Nicaragua,VISA_FREE,90,Миграционная служба Никарагуа,https://www.inac.gob.ni/,2026-08-21,https://canigo.world/ru/travel/kazakhstan/nicaragua
+KZ,Kazakhstan,NL,The Netherlands,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kazakhstan/the-netherlands
+KZ,Kazakhstan,NO,Norway,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kazakhstan/norway
+KZ,Kazakhstan,NP,Nepal,VISA_ON_ARRIVAL,90,Nepal — Department of Immigration,https://www.immigration.gov.np/,2026-12-02,https://canigo.world/ru/travel/kazakhstan/nepal
+KZ,Kazakhstan,OM,Oman,VISA_FREE,14,Royal Oman Police — visa-free entry list,https://www.rop.gov.om/,2026-12-02,https://canigo.world/ru/travel/kazakhstan/oman
+KZ,Kazakhstan,PL,Poland,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kazakhstan/poland
+KZ,Kazakhstan,PT,Portugal,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kazakhstan/portugal
+KZ,Kazakhstan,PW,Palau,VISA_ON_ARRIVAL,30,Palau — Bureau of Immigration,https://www.palaugov.pw/,2026-12-02,https://canigo.world/ru/travel/kazakhstan/palau
+KZ,Kazakhstan,QA,Qatar,VISA_FREE,30,Qatar Tourism,https://visitqatar.com/intl-en/plan-your-trip/visas,2026-08-21,https://canigo.world/ru/travel/kazakhstan/qatar
+KZ,Kazakhstan,RO,Romania,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kazakhstan/romania
+KZ,Kazakhstan,RW,Rwanda,VISA_ON_ARRIVAL,30,Rwanda — Directorate General of Immigration (migration.gov.rw),https://www.migration.gov.rw/visa/visitors-visa,2026-12-02,https://canigo.world/ru/travel/kazakhstan/rwanda
+KZ,Kazakhstan,SA,Saudi Arabia,VISA_ON_ARRIVAL,90,Saudi Arabia — Tourist eVisa (visitsaudi.com),https://visa.visitsaudi.com/,2026-12-02,https://canigo.world/ru/travel/kazakhstan/saudi-arabia
+KZ,Kazakhstan,SC,Seychelles,ETA,90,ics.gov.sc,https://www.ics.gov.sc/permits/visitors-permit,2026-12-02,https://canigo.world/ru/travel/kazakhstan/seychelles
+KZ,Kazakhstan,SE,Sweden,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kazakhstan/sweden
+KZ,Kazakhstan,SI,Slovenia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kazakhstan/slovenia
+KZ,Kazakhstan,SK,Slovakia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/kazakhstan/slovakia
+KZ,Kazakhstan,SM,San Marino,VISA_REQUIRED,,EUR-Lex (доступ в Шенген),https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02018R1806-20251230,2026-08-21,https://canigo.world/ru/travel/kazakhstan/san-marino
+KZ,Kazakhstan,SO,Somalia,E_VISA,30,Somalia Immigration & Citizenship Agency (eVisa),https://evisa.gov.so/,2026-12-02,https://canigo.world/ru/travel/kazakhstan/somalia
+KZ,Kazakhstan,SR,Suriname,ETA,90,e-Visa портал Суринама,https://suriname.vfsevisa.com/,2026-08-21,https://canigo.world/ru/travel/kazakhstan/suriname
+KZ,Kazakhstan,TH,Thailand,VISA_FREE,30,Thailand — Ministry of Foreign Affairs,https://www.mfa.go.th/en/,2026-12-02,https://canigo.world/ru/travel/kazakhstan/thailand
+KZ,Kazakhstan,TL,Timor Leste,VISA_ON_ARRIVAL,30,Timor-Leste — Migração,https://migracao.gov.tl/,2026-12-02,https://canigo.world/ru/travel/kazakhstan/timor-leste
+KZ,Kazakhstan,TV,Tuvalu,VISA_ON_ARRIVAL,30,Tuvalu — Immigration,https://www.gov.tv/,2026-12-02,https://canigo.world/ru/travel/kazakhstan/tuvalu
+KZ,Kazakhstan,TZ,Tanzania,VISA_ON_ARRIVAL,90,Tanzania Immigration Services (eVisa),https://visa.immigration.go.tz/,2026-12-02,https://canigo.world/ru/travel/kazakhstan/tanzania
+KZ,Kazakhstan,WS,Samoa,VISA_ON_ARRIVAL,90,Samoa — Immigration,https://www.samoaimmigration.gov.ws/,2026-12-02,https://canigo.world/ru/travel/kazakhstan/samoa
+KZ,Kazakhstan,ZW,Zimbabwe,VISA_ON_ARRIVAL,90,Zimbabwe — eVisa (Immigration),https://www.evisa.gov.zw/,2026-12-02,https://canigo.world/ru/travel/kazakhstan/zimbabwe
+LA,Laos,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+LB,Lebanon,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+LB,Lebanon,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+LC,Saint Lucia,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+LI,Liechtenstein,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+LI,Liechtenstein,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+LK,Sri Lanka,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+LR,Liberia,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+LS,Lesotho,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+LT,Lithuania,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+LT,Lithuania,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+LU,Luxembourg,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+LU,Luxembourg,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+LV,Latvia,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+LV,Latvia,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+LY,Libya,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+MA,Morocco,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+MA,Morocco,PE,Peru,VISA_REQUIRED,,busquedas.elperuano.pe,https://busquedas.elperuano.pe/dispositivo/NL/2538175-3,2026-11-28,https://canigo.world/en/travel/peru
+MC,Monaco,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+MC,Monaco,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+MD,Moldova,AT,Austria,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/moldova/austria
+MD,Moldova,BE,Belgium,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/moldova/belgium
+MD,Moldova,BG,Bulgaria,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/moldova/bulgaria
+MD,Moldova,CH,Switzerland,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/moldova/switzerland
+MD,Moldova,CZ,Czechia,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/moldova/czechia
+MD,Moldova,DE,Germany,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/moldova/germany
+MD,Moldova,DJ,Djibouti,E_VISA,30,Republic of Djibouti — official eVisa portal,https://evisa.gouv.dj/,2026-12-02,https://canigo.world/ru/travel/moldova/djibouti
+MD,Moldova,DK,Denmark,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/moldova/denmark
+MD,Moldova,EE,Estonia,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/moldova/estonia
+MD,Moldova,EG,Egypt,E_VISA,30,Egypt — official e-Visa (visa2egypt.gov.eg),https://visa2egypt.gov.eg/,2026-12-02,https://canigo.world/ru/travel/moldova/egypt
+MD,Moldova,ES,Spain,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/moldova/spain
+MD,Moldova,FI,Finland,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/moldova/finland
+MD,Moldova,FR,France,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/moldova/france
+MD,Moldova,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/ru/travel/moldova/united-kingdom
+MD,Moldova,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/ru/travel/moldova/georgia
+MD,Moldova,GR,Greece,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/moldova/greece
+MD,Moldova,HR,Croatia,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/moldova/croatia
+MD,Moldova,HU,Hungary,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/moldova/hungary
+MD,Moldova,IR,Iran,E_VISA,30,Iran — MFA e-Visa (evisatraveller.mfa.ir),https://evisatraveller.mfa.ir/,2026-12-02,https://canigo.world/ru/travel/moldova/iran
+MD,Moldova,IS,Iceland,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/moldova/iceland
+MD,Moldova,IT,Italy,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/moldova/italy
+MD,Moldova,JO,Jordan,VISA_ON_ARRIVAL,90,Government of Jordan — Travel Visas (jordan.gov.jo),https://jordan.gov.jo/EN/Pages/Travel_Visas,2026-12-02,https://canigo.world/ru/travel/moldova/jordan
+MD,Moldova,LI,Liechtenstein,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/moldova/liechtenstein
+MD,Moldova,LT,Lithuania,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/moldova/lithuania
+MD,Moldova,LU,Luxembourg,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/moldova/luxembourg
+MD,Moldova,LV,Latvia,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/moldova/latvia
+MD,Moldova,MT,Malta,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/moldova/malta
+MD,Moldova,MV,Maldives,VISA_ON_ARRIVAL,30,Maldives Immigration (IMUGA),https://imuga.immigration.gov.mv/,2026-12-02,https://canigo.world/ru/travel/moldova/maldives
+MD,Moldova,NI,Nicaragua,VISA_FREE,90,Nicaragua — Dirección de Migración (Decreto 002-2026),https://www.migob.gob.ni/migracion/,2026-12-02,https://canigo.world/ru/travel/moldova/nicaragua
+MD,Moldova,NL,The Netherlands,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/moldova/the-netherlands
+MD,Moldova,NO,Norway,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/moldova/norway
+MD,Moldova,OM,Oman,VISA_FREE,14,Royal Oman Police — visa-free entry list,https://www.rop.gov.om/,2026-12-02,https://canigo.world/ru/travel/moldova/oman
+MD,Moldova,PE,Peru,VISA_FREE,183,Perú — Superintendencia Nacional de Migraciones (D.L. 1582),https://www.gob.pe/migraciones,2026-12-02,https://canigo.world/ru/travel/moldova/peru
+MD,Moldova,PL,Poland,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/moldova/poland
+MD,Moldova,PT,Portugal,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/moldova/portugal
+MD,Moldova,RO,Romania,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/moldova/romania
+MD,Moldova,RW,Rwanda,VISA_ON_ARRIVAL,30,Rwanda — Directorate General of Immigration (migration.gov.rw),https://www.migration.gov.rw/visa/visitors-visa,2026-12-02,https://canigo.world/ru/travel/moldova/rwanda
+MD,Moldova,SC,Seychelles,ETA,90,Seychelles Electronic Border System (ics.gov.sc),https://seychelles.govtas.com/en,2026-12-02,https://canigo.world/ru/travel/moldova/seychelles
+MD,Moldova,SE,Sweden,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/moldova/sweden
+MD,Moldova,SI,Slovenia,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/moldova/slovenia
+MD,Moldova,SK,Slovakia,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/moldova/slovakia
+MD,Moldova,SO,Somalia,E_VISA,30,Somalia Immigration & Citizenship Agency (eVisa),https://evisa.gov.so/,2026-12-02,https://canigo.world/ru/travel/moldova/somalia
+MD,Moldova,SR,Suriname,E_VISA,90,"Suriname — e-Visa (VFS, официальный портал)",https://suriname.vfsevisa.com/,2026-12-02,https://canigo.world/ru/travel/moldova/suriname
+ME,Montenegro,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+ME,Montenegro,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+MG,Madagascar,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+MH,Marshall Islands,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+MK,North Macedonia,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+ML,Mali,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+MM,Myanmar,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+MN,Mongolia,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+MO,Macao,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+MR,Mauritania,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+MT,Malta,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+MT,Malta,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+MU,Mauritius,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+MU,Mauritius,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+MV,Maldives,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+MW,Malawi,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+MX,Mexico,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+MX,Mexico,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+MY,Malaysia,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+MY,Malaysia,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+MZ,Mozambique,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+NA,Namibia,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+NC,New Caledonia,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+NE,Niger,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+NG,Nigeria,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+NI,Nicaragua,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+NL,The Netherlands,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+NL,The Netherlands,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+NO,Norway,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+NO,Norway,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+NP,Nepal,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+NR,Nauru,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+NZ,New Zealand,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+NZ,New Zealand,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+OM,Oman,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+OM,Oman,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+PA,Panama,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+PA,Panama,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+PA,Panama,VE,Venezuela,VISA_FREE,,rnv.gob.ve,https://rnv.gob.ve/delcy-rodriguez-suprime-visas-a-panama/,2026-11-28,https://canigo.world/en/travel/venezuela
+PE,Peru,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+PF,French Polynesia,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+PG,Papua New Guinea,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+PH,Philippines,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+PK,Pakistan,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+PL,Poland,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+PL,Poland,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+PS,Palestinian Territory,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+PT,Portugal,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+PT,Portugal,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+PW,Palau,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+PY,Paraguay,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+QA,Qatar,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+QA,Qatar,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+RO,Romania,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+RO,Romania,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+RS,Serbia,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+RS,Serbia,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+RU,Russia,AT,Austria,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/russia/austria
+RU,Russia,BE,Belgium,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/russia/belgium
+RU,Russia,BG,Bulgaria,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/russia/bulgaria
+RU,Russia,CH,Switzerland,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/russia/switzerland
+RU,Russia,CV,Cabo Verde,VISA_REQUIRED,,"Cabo Verde — EASE (lista de países, visto prévio)",https://www.ease.gov.cv/,2026-12-02,https://canigo.world/ru/travel/russia/cabo-verde
+RU,Russia,CZ,Czechia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/russia/czechia
+RU,Russia,DE,Germany,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/russia/germany
+RU,Russia,DJ,Djibouti,E_VISA,30,Republic of Djibouti — official eVisa portal,https://evisa.gouv.dj/,2026-12-02,https://canigo.world/ru/travel/russia/djibouti
+RU,Russia,DK,Denmark,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/russia/denmark
+RU,Russia,DO,Dominican Republic,VISA_FREE,30,Rep. Dominicana — Migración (e-Ticket),https://eticket.migracion.gob.do/,2026-12-02,https://canigo.world/ru/travel/russia/dominican-republic
+RU,Russia,EE,Estonia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/russia/estonia
+RU,Russia,ES,Spain,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/russia/spain
+RU,Russia,FR,France,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/russia/france
+RU,Russia,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/ru/travel/russia/united-kingdom
+RU,Russia,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/ru/travel/russia/georgia
+RU,Russia,GR,Greece,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/russia/greece
+RU,Russia,HR,Croatia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/russia/croatia
+RU,Russia,HU,Hungary,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/russia/hungary
+RU,Russia,ID,Indonesia,VISA_ON_ARRIVAL,30,Indonesia Immigration (Permenkumham 10/2026),https://www.imigrasi.go.id/,2026-12-02,https://canigo.world/ru/travel/russia/indonesia
+RU,Russia,IR,Iran,VISA_ON_ARRIVAL,30,Iran — MFA e-Visa (evisatraveller.mfa.ir),https://evisatraveller.mfa.ir/,2026-12-02,https://canigo.world/ru/travel/russia/iran
+RU,Russia,IS,Iceland,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/russia/iceland
+RU,Russia,IT,Italy,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/russia/italy
+RU,Russia,JO,Jordan,VISA_ON_ARRIVAL,90,Government of Jordan — Travel Visas (jordan.gov.jo),https://jordan.gov.jo/EN/Pages/Travel_Visas,2026-12-02,https://canigo.world/ru/travel/russia/jordan
+RU,Russia,LI,Liechtenstein,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/russia/liechtenstein
+RU,Russia,LT,Lithuania,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/russia/lithuania
+RU,Russia,LU,Luxembourg,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/russia/luxembourg
+RU,Russia,ME,Montenegro,VISA_REQUIRED,,VFS Global — официальный партнёр посольства Черногории,https://visa.vfsglobal.com/rus/ru/mne/,2026-11-20,https://canigo.world/ru/travel/russia/montenegro
+RU,Russia,MT,Malta,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/russia/malta
+RU,Russia,MU,Mauritius,VISA_FREE,60,mauritius.mid.ru,https://mauritius.mid.ru/en/consular-services/visa/,2026-12-03,https://canigo.world/ru/travel/russia/mauritius
+RU,Russia,MV,Maldives,VISA_ON_ARRIVAL,30,Maldives Immigration (IMUGA),https://imuga.immigration.gov.mv/,2026-12-02,https://canigo.world/ru/travel/russia/maldives
+RU,Russia,MW,Malawi,VISA_ON_ARRIVAL,30,Malawi — Department of Immigration,https://www.immigration.gov.mw/,2026-12-02,https://canigo.world/ru/travel/russia/malawi
+RU,Russia,MZ,Mozambique,ETA,30,Mozambique — eVisa (evisa.gov.mz),https://evisa.gov.mz/,2026-12-02,https://canigo.world/ru/travel/russia/mozambique
+RU,Russia,NI,Nicaragua,VISA_FREE,90,Nicaragua — Dirección de Migración (Decreto 002-2026),https://www.migob.gob.ni/migracion/,2026-12-02,https://canigo.world/ru/travel/russia/nicaragua
+RU,Russia,NL,The Netherlands,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/russia/the-netherlands
+RU,Russia,NO,Norway,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/russia/norway
+RU,Russia,OM,Oman,VISA_FREE,30,kdmid.ru,https://www.kdmid.ru/docs/oman/information-about-the-country/,2026-12-03,https://canigo.world/ru/travel/russia/oman
+RU,Russia,PE,Peru,VISA_FREE,183,Perú — Superintendencia Nacional de Migraciones (D.L. 1582),https://www.gob.pe/migraciones,2026-12-02,https://canigo.world/ru/travel/russia/peru
+RU,Russia,PG,Papua New Guinea,E_VISA,30,Papua New Guinea — Immigration & Citizenship Authority,https://ica.gov.pg/,2026-12-02,https://canigo.world/ru/travel/russia/papua-new-guinea
+RU,Russia,PL,Poland,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/russia/poland
+RU,Russia,PT,Portugal,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/russia/portugal
+RU,Russia,QA,Qatar,VISA_ON_ARRIVAL,90,Visit Qatar / Hayya (visitqatar.com),https://visitqatar.com/intl-en/plan-your-trip/visas,2026-12-02,https://canigo.world/ru/travel/russia/qatar
+RU,Russia,RO,Romania,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/russia/romania
+RU,Russia,RW,Rwanda,VISA_ON_ARRIVAL,30,Rwanda — Directorate General of Immigration (migration.gov.rw),https://www.migration.gov.rw/visa/visitors-visa,2026-12-02,https://canigo.world/ru/travel/russia/rwanda
+RU,Russia,SA,Saudi Arabia,VISA_ON_ARRIVAL,90,Saudi Arabia — Tourist eVisa (visitsaudi.com),https://visa.visitsaudi.com/,2026-12-02,https://canigo.world/ru/travel/russia/saudi-arabia
+RU,Russia,SC,Seychelles,ETA,90,Seychelles Electronic Border System (ics.gov.sc),https://seychelles.govtas.com/en,2026-12-02,https://canigo.world/ru/travel/russia/seychelles
+RU,Russia,SE,Sweden,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/russia/sweden
+RU,Russia,SI,Slovenia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/russia/slovenia
+RU,Russia,SK,Slovakia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/russia/slovakia
+RU,Russia,SO,Somalia,E_VISA,30,Somalia Immigration & Citizenship Agency (eVisa),https://evisa.gov.so/,2026-12-02,https://canigo.world/ru/travel/russia/somalia
+RU,Russia,SR,Suriname,VISA_FREE,90,"Suriname — e-Visa (VFS, официальный портал)",https://suriname.vfsevisa.com/,2026-12-02,https://canigo.world/ru/travel/russia/suriname
+RW,Rwanda,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+SA,Saudi Arabia,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+SA,Saudi Arabia,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+SB,Solomon Islands,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+SC,Seychelles,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+SC,Seychelles,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+SD,Sudan,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+SE,Sweden,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+SE,Sweden,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+SG,Singapore,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+SG,Singapore,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+SI,Slovenia,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+SI,Slovenia,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+SK,Slovakia,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+SK,Slovakia,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+SL,Sierra Leone,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+SM,San Marino,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+SM,San Marino,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+SN,Senegal,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+SO,Somalia,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+SR,Suriname,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+SS,South Sudan,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+ST,Sao Tome and Principe,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+SV,El Salvador,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+SV,El Salvador,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+SX,Sint Maarten,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+SY,Syria,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+SZ,Eswatini,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+TC,Turks and Caicos Islands,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+TD,Chad,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+TG,Togo,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+TH,Thailand,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+TH,Thailand,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+TJ,Tajikistan,AT,Austria,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/tajikistan/austria
+TJ,Tajikistan,BE,Belgium,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/tajikistan/belgium
+TJ,Tajikistan,BG,Bulgaria,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/tajikistan/bulgaria
+TJ,Tajikistan,CH,Switzerland,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/tajikistan/switzerland
+TJ,Tajikistan,CV,Cabo Verde,VISA_REQUIRED,,"Cabo Verde — EASE (lista de países, visto prévio)",https://www.ease.gov.cv/,2026-12-02,https://canigo.world/ru/travel/tajikistan/cabo-verde
+TJ,Tajikistan,CZ,Czechia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/tajikistan/czechia
+TJ,Tajikistan,DE,Germany,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/tajikistan/germany
+TJ,Tajikistan,DJ,Djibouti,E_VISA,30,Republic of Djibouti — official eVisa portal,https://evisa.gouv.dj/,2026-12-02,https://canigo.world/ru/travel/tajikistan/djibouti
+TJ,Tajikistan,DK,Denmark,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/tajikistan/denmark
+TJ,Tajikistan,EE,Estonia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/tajikistan/estonia
+TJ,Tajikistan,ES,Spain,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/tajikistan/spain
+TJ,Tajikistan,FI,Finland,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/tajikistan/finland
+TJ,Tajikistan,FR,France,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/tajikistan/france
+TJ,Tajikistan,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/ru/travel/tajikistan/united-kingdom
+TJ,Tajikistan,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/ru/travel/tajikistan/georgia
+TJ,Tajikistan,GR,Greece,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/tajikistan/greece
+TJ,Tajikistan,HR,Croatia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/tajikistan/croatia
+TJ,Tajikistan,HU,Hungary,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/tajikistan/hungary
+TJ,Tajikistan,IS,Iceland,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/tajikistan/iceland
+TJ,Tajikistan,IT,Italy,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/tajikistan/italy
+TJ,Tajikistan,JO,Jordan,VISA_ON_ARRIVAL,90,Government of Jordan — Travel Visas (jordan.gov.jo),https://jordan.gov.jo/EN/Pages/Travel_Visas,2026-12-02,https://canigo.world/ru/travel/tajikistan/jordan
+TJ,Tajikistan,LI,Liechtenstein,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/tajikistan/liechtenstein
+TJ,Tajikistan,LT,Lithuania,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/tajikistan/lithuania
+TJ,Tajikistan,LU,Luxembourg,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/tajikistan/luxembourg
+TJ,Tajikistan,LV,Latvia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/tajikistan/latvia
+TJ,Tajikistan,MT,Malta,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/tajikistan/malta
+TJ,Tajikistan,MV,Maldives,VISA_ON_ARRIVAL,30,Maldives Immigration (IMUGA),https://imuga.immigration.gov.mv/,2026-12-02,https://canigo.world/ru/travel/tajikistan/maldives
+TJ,Tajikistan,NI,Nicaragua,VISA_REQUIRED,,Nicaragua — Dirección de Migración (Decreto 002-2026),https://www.migob.gob.ni/migracion/,2026-12-02,https://canigo.world/ru/travel/tajikistan/nicaragua
+TJ,Tajikistan,NL,The Netherlands,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/tajikistan/the-netherlands
+TJ,Tajikistan,NO,Norway,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/tajikistan/norway
+TJ,Tajikistan,OM,Oman,VISA_FREE,14,Royal Oman Police — visa-free entry list,https://www.rop.gov.om/,2026-12-02,https://canigo.world/ru/travel/tajikistan/oman
+TJ,Tajikistan,PL,Poland,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/tajikistan/poland
+TJ,Tajikistan,PT,Portugal,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/tajikistan/portugal
+TJ,Tajikistan,RO,Romania,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/tajikistan/romania
+TJ,Tajikistan,RW,Rwanda,VISA_ON_ARRIVAL,30,Rwanda — Directorate General of Immigration (migration.gov.rw),https://www.migration.gov.rw/visa/visitors-visa,2026-12-02,https://canigo.world/ru/travel/tajikistan/rwanda
+TJ,Tajikistan,SC,Seychelles,ETA,90,Seychelles Electronic Border System (ics.gov.sc),https://seychelles.govtas.com/en,2026-12-02,https://canigo.world/ru/travel/tajikistan/seychelles
+TJ,Tajikistan,SE,Sweden,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/tajikistan/sweden
+TJ,Tajikistan,SI,Slovenia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/tajikistan/slovenia
+TJ,Tajikistan,SK,Slovakia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/tajikistan/slovakia
+TJ,Tajikistan,SO,Somalia,E_VISA,30,Somalia Immigration & Citizenship Agency (eVisa),https://evisa.gov.so/,2026-12-02,https://canigo.world/ru/travel/tajikistan/somalia
+TJ,Tajikistan,SR,Suriname,E_VISA,90,"Suriname — e-Visa (VFS, официальный портал)",https://suriname.vfsevisa.com/,2026-12-02,https://canigo.world/ru/travel/tajikistan/suriname
+TL,Timor Leste,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+TM,Turkmenistan,AT,Austria,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/turkmenistan/austria
+TM,Turkmenistan,BE,Belgium,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/turkmenistan/belgium
+TM,Turkmenistan,BG,Bulgaria,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/turkmenistan/bulgaria
+TM,Turkmenistan,CH,Switzerland,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/turkmenistan/switzerland
+TM,Turkmenistan,CV,Cabo Verde,VISA_REQUIRED,,"Cabo Verde — EASE (lista de países, visto prévio)",https://www.ease.gov.cv/,2026-12-02,https://canigo.world/ru/travel/turkmenistan/cabo-verde
+TM,Turkmenistan,CZ,Czechia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/turkmenistan/czechia
+TM,Turkmenistan,DE,Germany,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/turkmenistan/germany
+TM,Turkmenistan,DJ,Djibouti,E_VISA,30,Republic of Djibouti — official eVisa portal,https://evisa.gouv.dj/,2026-12-02,https://canigo.world/ru/travel/turkmenistan/djibouti
+TM,Turkmenistan,DK,Denmark,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/turkmenistan/denmark
+TM,Turkmenistan,EE,Estonia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/turkmenistan/estonia
+TM,Turkmenistan,ES,Spain,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/turkmenistan/spain
+TM,Turkmenistan,FI,Finland,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/turkmenistan/finland
+TM,Turkmenistan,FR,France,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/turkmenistan/france
+TM,Turkmenistan,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/ru/travel/turkmenistan/united-kingdom
+TM,Turkmenistan,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/ru/travel/turkmenistan/georgia
+TM,Turkmenistan,GR,Greece,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/turkmenistan/greece
+TM,Turkmenistan,HR,Croatia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/turkmenistan/croatia
+TM,Turkmenistan,HU,Hungary,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/turkmenistan/hungary
+TM,Turkmenistan,IR,Iran,VISA_ON_ARRIVAL,30,Iran — MFA e-Visa (evisatraveller.mfa.ir),https://evisatraveller.mfa.ir/,2026-12-02,https://canigo.world/ru/travel/turkmenistan/iran
+TM,Turkmenistan,IS,Iceland,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/turkmenistan/iceland
+TM,Turkmenistan,IT,Italy,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/turkmenistan/italy
+TM,Turkmenistan,JO,Jordan,VISA_ON_ARRIVAL,90,Government of Jordan — Travel Visas (jordan.gov.jo),https://jordan.gov.jo/EN/Pages/Travel_Visas,2026-12-02,https://canigo.world/ru/travel/turkmenistan/jordan
+TM,Turkmenistan,LI,Liechtenstein,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/turkmenistan/liechtenstein
+TM,Turkmenistan,LT,Lithuania,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/turkmenistan/lithuania
+TM,Turkmenistan,LU,Luxembourg,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/turkmenistan/luxembourg
+TM,Turkmenistan,LV,Latvia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/turkmenistan/latvia
+TM,Turkmenistan,MT,Malta,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/turkmenistan/malta
+TM,Turkmenistan,MV,Maldives,VISA_ON_ARRIVAL,30,Maldives Immigration (IMUGA),https://imuga.immigration.gov.mv/,2026-12-02,https://canigo.world/ru/travel/turkmenistan/maldives
+TM,Turkmenistan,NI,Nicaragua,VISA_REQUIRED,,Nicaragua — Dirección de Migración (Decreto 002-2026),https://www.migob.gob.ni/migracion/,2026-12-02,https://canigo.world/ru/travel/turkmenistan/nicaragua
+TM,Turkmenistan,NL,The Netherlands,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/turkmenistan/the-netherlands
+TM,Turkmenistan,NO,Norway,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/turkmenistan/norway
+TM,Turkmenistan,OM,Oman,VISA_FREE,14,Royal Oman Police — visa-free entry list,https://www.rop.gov.om/,2026-12-02,https://canigo.world/ru/travel/turkmenistan/oman
+TM,Turkmenistan,PL,Poland,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/turkmenistan/poland
+TM,Turkmenistan,PT,Portugal,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/turkmenistan/portugal
+TM,Turkmenistan,RO,Romania,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/turkmenistan/romania
+TM,Turkmenistan,RW,Rwanda,VISA_ON_ARRIVAL,30,Rwanda — Directorate General of Immigration (migration.gov.rw),https://www.migration.gov.rw/visa/visitors-visa,2026-12-02,https://canigo.world/ru/travel/turkmenistan/rwanda
+TM,Turkmenistan,SC,Seychelles,ETA,90,Seychelles Electronic Border System (ics.gov.sc),https://seychelles.govtas.com/en,2026-12-02,https://canigo.world/ru/travel/turkmenistan/seychelles
+TM,Turkmenistan,SE,Sweden,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/turkmenistan/sweden
+TM,Turkmenistan,SI,Slovenia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/turkmenistan/slovenia
+TM,Turkmenistan,SK,Slovakia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/turkmenistan/slovakia
+TM,Turkmenistan,SO,Somalia,E_VISA,30,Somalia Immigration & Citizenship Agency (eVisa),https://evisa.gov.so/,2026-12-02,https://canigo.world/ru/travel/turkmenistan/somalia
+TM,Turkmenistan,SR,Suriname,E_VISA,90,"Suriname — e-Visa (VFS, официальный портал)",https://suriname.vfsevisa.com/,2026-12-02,https://canigo.world/ru/travel/turkmenistan/suriname
+TM,Turkmenistan,US,United States,VISA_REQUIRED,,U.S. Department of State (travel.state.gov),https://travel.state.gov/content/travel/en/us-visas.html,2026-12-02,https://canigo.world/ru/travel/turkmenistan/united-states
+TN,Tunisia,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+TO,Tonga,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+TR,Turkey,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+TR,Turkey,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+TR,Turkey,ME,Montenegro,VISA_REQUIRED,,VFS Global — официальный партнёр посольства Черногории,https://visa.vfsglobal.com/tur/en/mne/,2026-11-20,https://canigo.world/en/travel/montenegro
+TT,Trinidad and Tobago,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+TV,Tuvalu,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+TW,Taiwan,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+TZ,Tanzania,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+UA,Ukraine,AT,Austria,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/ukraine/austria
+UA,Ukraine,BE,Belgium,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/ukraine/belgium
+UA,Ukraine,BG,Bulgaria,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/ukraine/bulgaria
+UA,Ukraine,CH,Switzerland,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/ukraine/switzerland
+UA,Ukraine,CZ,Czechia,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/ukraine/czechia
+UA,Ukraine,DE,Germany,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/ukraine/germany
+UA,Ukraine,DJ,Djibouti,E_VISA,30,Republic of Djibouti — official eVisa portal,https://evisa.gouv.dj/,2026-12-02,https://canigo.world/ru/travel/ukraine/djibouti
+UA,Ukraine,DK,Denmark,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/ukraine/denmark
+UA,Ukraine,DO,Dominican Republic,VISA_FREE,90,Rep. Dominicana — Migración (e-Ticket),https://eticket.migracion.gob.do/,2026-12-02,https://canigo.world/ru/travel/ukraine/dominican-republic
+UA,Ukraine,EE,Estonia,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/ukraine/estonia
+UA,Ukraine,ES,Spain,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/ukraine/spain
+UA,Ukraine,FI,Finland,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/ukraine/finland
+UA,Ukraine,FR,France,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/ukraine/france
+UA,Ukraine,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/ru/travel/ukraine/united-kingdom
+UA,Ukraine,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/ru/travel/ukraine/georgia
+UA,Ukraine,GR,Greece,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/ukraine/greece
+UA,Ukraine,HR,Croatia,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/ukraine/croatia
+UA,Ukraine,HU,Hungary,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/ukraine/hungary
+UA,Ukraine,IR,Iran,VISA_ON_ARRIVAL,30,Iran — MFA e-Visa (evisatraveller.mfa.ir),https://evisatraveller.mfa.ir/,2026-12-02,https://canigo.world/ru/travel/ukraine/iran
+UA,Ukraine,IS,Iceland,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/ukraine/iceland
+UA,Ukraine,IT,Italy,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/ukraine/italy
+UA,Ukraine,JO,Jordan,VISA_ON_ARRIVAL,90,Government of Jordan — Travel Visas (jordan.gov.jo),https://jordan.gov.jo/EN/Pages/Travel_Visas,2026-12-02,https://canigo.world/ru/travel/ukraine/jordan
+UA,Ukraine,LI,Liechtenstein,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/ukraine/liechtenstein
+UA,Ukraine,LT,Lithuania,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/ukraine/lithuania
+UA,Ukraine,LU,Luxembourg,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/ukraine/luxembourg
+UA,Ukraine,LV,Latvia,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/ukraine/latvia
+UA,Ukraine,MT,Malta,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/ukraine/malta
+UA,Ukraine,MV,Maldives,VISA_ON_ARRIVAL,30,Maldives Immigration (IMUGA),https://imuga.immigration.gov.mv/,2026-12-02,https://canigo.world/ru/travel/ukraine/maldives
+UA,Ukraine,MZ,Mozambique,ETA,30,Mozambique — eVisa (evisa.gov.mz),https://evisa.gov.mz/,2026-12-02,https://canigo.world/ru/travel/ukraine/mozambique
+UA,Ukraine,NI,Nicaragua,VISA_REQUIRED,,Nicaragua — Dirección de Migración (Decreto 002-2026),https://www.migob.gob.ni/migracion/,2026-12-02,https://canigo.world/ru/travel/ukraine/nicaragua
+UA,Ukraine,NL,The Netherlands,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/ukraine/the-netherlands
+UA,Ukraine,NO,Norway,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/ukraine/norway
+UA,Ukraine,OM,Oman,VISA_FREE,14,Royal Oman Police — visa-free entry list,https://www.rop.gov.om/,2026-12-02,https://canigo.world/ru/travel/ukraine/oman
+UA,Ukraine,PE,Peru,VISA_FREE,183,Perú — Superintendencia Nacional de Migraciones (D.L. 1582),https://www.gob.pe/migraciones,2026-12-02,https://canigo.world/ru/travel/ukraine/peru
+UA,Ukraine,PL,Poland,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/ukraine/poland
+UA,Ukraine,PT,Portugal,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/ukraine/portugal
+UA,Ukraine,QA,Qatar,VISA_ON_ARRIVAL,90,Visit Qatar / Hayya (visitqatar.com),https://visitqatar.com/intl-en/plan-your-trip/visas,2026-12-02,https://canigo.world/ru/travel/ukraine/qatar
+UA,Ukraine,RO,Romania,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/ukraine/romania
+UA,Ukraine,RW,Rwanda,VISA_ON_ARRIVAL,30,Rwanda — Directorate General of Immigration (migration.gov.rw),https://www.migration.gov.rw/visa/visitors-visa,2026-12-02,https://canigo.world/ru/travel/ukraine/rwanda
+UA,Ukraine,SC,Seychelles,ETA,90,Seychelles Electronic Border System (ics.gov.sc),https://seychelles.govtas.com/en,2026-12-02,https://canigo.world/ru/travel/ukraine/seychelles
+UA,Ukraine,SE,Sweden,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/ukraine/sweden
+UA,Ukraine,SI,Slovenia,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/ukraine/slovenia
+UA,Ukraine,SK,Slovakia,VISA_FREE,90,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/ukraine/slovakia
+UA,Ukraine,SO,Somalia,E_VISA,30,Somalia Immigration & Citizenship Agency (eVisa),https://evisa.gov.so/,2026-12-02,https://canigo.world/ru/travel/ukraine/somalia
+UA,Ukraine,SR,Suriname,E_VISA,90,"Suriname — e-Visa (VFS, официальный портал)",https://suriname.vfsevisa.com/,2026-12-02,https://canigo.world/ru/travel/ukraine/suriname
+UG,Uganda,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+US,United States,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+US,United States,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+UY,Uruguay,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+UZ,Uzbekistan,AT,Austria,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/uzbekistan/austria
+UZ,Uzbekistan,BE,Belgium,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/uzbekistan/belgium
+UZ,Uzbekistan,BG,Bulgaria,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/uzbekistan/bulgaria
+UZ,Uzbekistan,CH,Switzerland,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/uzbekistan/switzerland
+UZ,Uzbekistan,CV,Cabo Verde,VISA_REQUIRED,,"Cabo Verde — EASE (lista de países, visto prévio)",https://www.ease.gov.cv/,2026-12-02,https://canigo.world/ru/travel/uzbekistan/cabo-verde
+UZ,Uzbekistan,CZ,Czechia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/uzbekistan/czechia
+UZ,Uzbekistan,DE,Germany,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/uzbekistan/germany
+UZ,Uzbekistan,DJ,Djibouti,E_VISA,30,Republic of Djibouti — official eVisa portal,https://evisa.gouv.dj/,2026-12-02,https://canigo.world/ru/travel/uzbekistan/djibouti
+UZ,Uzbekistan,DK,Denmark,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/uzbekistan/denmark
+UZ,Uzbekistan,EE,Estonia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/uzbekistan/estonia
+UZ,Uzbekistan,ES,Spain,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/uzbekistan/spain
+UZ,Uzbekistan,FI,Finland,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/uzbekistan/finland
+UZ,Uzbekistan,FR,France,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/uzbekistan/france
+UZ,Uzbekistan,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/ru/travel/uzbekistan/united-kingdom
+UZ,Uzbekistan,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/ru/travel/uzbekistan/georgia
+UZ,Uzbekistan,GR,Greece,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/uzbekistan/greece
+UZ,Uzbekistan,HR,Croatia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/uzbekistan/croatia
+UZ,Uzbekistan,HU,Hungary,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/uzbekistan/hungary
+UZ,Uzbekistan,IS,Iceland,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/uzbekistan/iceland
+UZ,Uzbekistan,IT,Italy,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/uzbekistan/italy
+UZ,Uzbekistan,JO,Jordan,VISA_ON_ARRIVAL,90,Government of Jordan — Travel Visas (jordan.gov.jo),https://jordan.gov.jo/EN/Pages/Travel_Visas,2026-12-02,https://canigo.world/ru/travel/uzbekistan/jordan
+UZ,Uzbekistan,LI,Liechtenstein,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/uzbekistan/liechtenstein
+UZ,Uzbekistan,LK,Sri Lanka,ETA,30,Sri Lanka — Electronic Travel Authorization (eta.gov.lk),https://www.eta.gov.lk/,2026-12-02,https://canigo.world/ru/travel/uzbekistan/sri-lanka
+UZ,Uzbekistan,LT,Lithuania,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/uzbekistan/lithuania
+UZ,Uzbekistan,LU,Luxembourg,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/uzbekistan/luxembourg
+UZ,Uzbekistan,LV,Latvia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/uzbekistan/latvia
+UZ,Uzbekistan,MT,Malta,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/uzbekistan/malta
+UZ,Uzbekistan,MV,Maldives,VISA_ON_ARRIVAL,30,Maldives Immigration (IMUGA),https://imuga.immigration.gov.mv/,2026-12-02,https://canigo.world/ru/travel/uzbekistan/maldives
+UZ,Uzbekistan,NI,Nicaragua,VISA_REQUIRED,,Nicaragua — Dirección de Migración (Decreto 002-2026),https://www.migob.gob.ni/migracion/,2026-12-02,https://canigo.world/ru/travel/uzbekistan/nicaragua
+UZ,Uzbekistan,NL,The Netherlands,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/uzbekistan/the-netherlands
+UZ,Uzbekistan,NO,Norway,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/uzbekistan/norway
+UZ,Uzbekistan,OM,Oman,VISA_FREE,14,Royal Oman Police — visa-free entry list,https://www.rop.gov.om/,2026-12-02,https://canigo.world/ru/travel/uzbekistan/oman
+UZ,Uzbekistan,PL,Poland,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/uzbekistan/poland
+UZ,Uzbekistan,PT,Portugal,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/uzbekistan/portugal
+UZ,Uzbekistan,RO,Romania,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/uzbekistan/romania
+UZ,Uzbekistan,RW,Rwanda,VISA_ON_ARRIVAL,30,Rwanda — Directorate General of Immigration (migration.gov.rw),https://www.migration.gov.rw/visa/visitors-visa,2026-12-02,https://canigo.world/ru/travel/uzbekistan/rwanda
+UZ,Uzbekistan,SC,Seychelles,ETA,90,Seychelles Electronic Border System (ics.gov.sc),https://seychelles.govtas.com/en,2026-12-02,https://canigo.world/ru/travel/uzbekistan/seychelles
+UZ,Uzbekistan,SE,Sweden,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/uzbekistan/sweden
+UZ,Uzbekistan,SI,Slovenia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/uzbekistan/slovenia
+UZ,Uzbekistan,SK,Slovakia,VISA_REQUIRED,,Регламент (ЕС) 2018/1806,https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng,2026-12-02,https://canigo.world/ru/travel/uzbekistan/slovakia
+UZ,Uzbekistan,SO,Somalia,E_VISA,30,Somalia Immigration & Citizenship Agency (eVisa),https://evisa.gov.so/,2026-12-02,https://canigo.world/ru/travel/uzbekistan/somalia
+UZ,Uzbekistan,SR,Suriname,E_VISA,90,"Suriname — e-Visa (VFS, официальный портал)",https://suriname.vfsevisa.com/,2026-12-02,https://canigo.world/ru/travel/uzbekistan/suriname
+VA,Vatican,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+VA,Vatican,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+VC,Saint Vincent and the Grenadines,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+VC,Saint Vincent and the Grenadines,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+VE,Venezuela,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+VG,British Virgin Islands,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+VN,Vietnam,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+VU,Vanuatu,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+WS,Samoa,GB,United Kingdom,ETA,180,"GOV.UK — Immigration Rules, Appendix ETA National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+XK,Kosovo,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+YE,Yemen,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+ZA,South Africa,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+ZA,South Africa,GE,Georgia,VISA_FREE,365,Georgia — Government Ordinance No. 255 (matsne.gov.ge),https://matsne.gov.ge/en/document/view/2867361,2026-12-02,https://canigo.world/en/travel/georgia
+ZM,Zambia,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
+ZW,Zimbabwe,GB,United Kingdom,VISA_REQUIRED,,"GOV.UK — Immigration Rules, Appendix Visitor: Visa National List",https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list,2026-11-29,https://canigo.world/en/travel/united-kingdom
